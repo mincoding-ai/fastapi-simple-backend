@@ -18,7 +18,7 @@ uv run uvicorn app.main:app --reload --app-dir src
 백엔드 Response 테스트
 ```shell
 http://127.0.0.1:8000
-http://127.0.0.1:8000/items/10
+http://127.0.0.1:8000/items/10?q=kfc
 http://127.0.0.1:8000/squre/22
 ```
 
